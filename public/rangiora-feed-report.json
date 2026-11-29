@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T04:00:33.376Z",
+  "generated_at": "2026-11-29T19:40:52.706Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=13928,13929,13930&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": "1077",
@@ -17,22 +17,14 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 21,
-  "source_vehicles_before_filter": 21,
+  "upstream_vehicles": 20,
+  "source_vehicles_before_filter": 20,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
   "published_vehicles": 20,
-  "match_rate": 0.9523809523809523,
+  "match_rate": 1,
   "matched_by_title_and_mileage": 20,
   "matched_by_title_only": null,
-  "unmatched": [
-    {
-      "vehicle_id": "165138",
-      "title": "2026 Ford Everest Sport 2.0L Bi Turbo Diesel 7 Seater SUV 4WD",
-      "mileage": "6656",
-      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=3777593",
-      "candidate_count": 0
-    }
-  ],
-  "inventory_cards_found": 123
+  "unmatched": [],
+  "inventory_cards_found": 124
 }
