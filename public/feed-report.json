@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T00:00:32.163Z",
-  "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,13928,13929,13930&type=6",
+  "generated_at": "2026-11-30T07:55:48.057Z",
+  "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,13928,13929,13930&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
   "custom_label_1": null,
@@ -17,14 +17,31 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 62,
-  "source_vehicles_before_filter": 62,
+  "upstream_vehicles": 63,
+  "source_vehicles_before_filter": 63,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 62,
-  "match_rate": 1,
-  "matched_by_title_and_mileage": 62,
+  "published_vehicles": 61,
+  "match_rate": 0.9682539682539683,
+  "matched_by_title_and_mileage": 61,
   "matched_by_title_only": null,
-  "unmatched": [],
-  "inventory_cards_found": 124
+  "unmatched": [
+    {
+      "vehicle_id": "95843",
+      "title": "2025 Ford Ranger New Gen Wildtrak 4WD PHEV 2.3L 10spd",
+      "mileage": "4243",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4090685",
+      "candidate_count": 0
+    },
+    {
+      "vehicle_id": "95825",
+      "title": "2025 Ford Everest New Gen Sport 4WD 2.0 Bi Turbo 10spd",
+      "mileage": "74580",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4090730",
+      "candidate_count": 0
+    }
+  ],
+  "inventory_cards_found": 61,
+  "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
+  "website_checked_this_run": false
 }
