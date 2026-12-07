@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:00:46.895Z",
+  "generated_at": "2026-12-07T21:00:56.874Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -17,14 +17,14 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 47,
-  "source_vehicles_before_filter": 47,
+  "upstream_vehicles": 53,
+  "source_vehicles_before_filter": 53,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 36,
-  "match_rate": 0.7659574468085106,
+  "published_vehicles": 41,
+  "match_rate": 0.7735849056603774,
   "matched_by_title_and_mileage": null,
-  "matched_by_title_only": 36,
+  "matched_by_title_only": 41,
   "unmatched": [
     {
       "vehicle_id": "165770",
@@ -57,7 +57,7 @@
     {
       "vehicle_id": "165878",
       "title": "2027 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4",
-      "mileage": "50",
+      "mileage": "100",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4070226",
       "candidate_count": 0
     },
@@ -90,6 +90,13 @@
       "candidate_count": 0
     },
     {
+      "vehicle_id": "806370",
+      "title": "2027 Ford Ranger Wildtrak 2.0L Turbo Diesel Double Cab 4WD",
+      "mileage": "50",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4070275",
+      "candidate_count": 0
+    },
+    {
       "vehicle_id": "798384",
       "title": "2027 Ford Ranger Wildtrak 2.0L Turbo Diesel Double Cab 4WD",
       "mileage": "50",
@@ -104,5 +111,5 @@
       "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 124
+  "inventory_cards_found": 136
 }

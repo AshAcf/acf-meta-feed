@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:00:48.595Z",
+  "generated_at": "2026-12-07T21:00:59.509Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1686&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -17,14 +17,14 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 8,
-  "source_vehicles_before_filter": 8,
+  "upstream_vehicles": 17,
+  "source_vehicles_before_filter": 17,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 8,
+  "published_vehicles": 17,
   "match_rate": 1,
   "matched_by_title_and_mileage": null,
-  "matched_by_title_only": 8,
+  "matched_by_title_only": 17,
   "unmatched": [],
-  "inventory_cards_found": 124
+  "inventory_cards_found": 136
 }
