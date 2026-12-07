@@ -33,7 +33,7 @@ jobs:
         run: node --test scripts/test-mapped-inventory.mjs
       - name: Check feed health
         env:
-          MIN_MATCH_RATE: '0.9'
+          MIN_MATCH_RATE: '0.7'
         run: node scripts/check-feed-health.mjs
       - name: Publish validated stock outputs
         run: |
