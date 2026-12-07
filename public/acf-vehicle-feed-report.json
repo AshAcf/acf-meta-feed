@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T05:48:14.061Z",
+  "generated_at": "2026-12-07T21:01:33.089Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-11-30T22:21:56.272Z",
-    "2026-11-30T22:21:59.562Z"
+    "2026-12-07T21:00:42.269Z",
+    "2026-12-07T21:00:45.112Z"
   ],
-  "published_vehicles": 102,
-  "new_demo_source_vehicles": 60,
-  "new_demo_published_vehicles": 42,
-  "new_demo_match_rate": 0.7,
+  "published_vehicles": 115,
+  "new_demo_source_vehicles": 70,
+  "new_demo_published_vehicles": 58,
+  "new_demo_match_rate": 0.8285714285714286,
   "minimum_new_demo_match_rate": 0.7,
   "unresolved": [
     {
@@ -48,41 +48,17 @@
       "title": "2027 Ford Ranger XLT Double Cab 4WD 3.0L V6 Diesel"
     },
     {
+      "vehicle_id": "806370",
+      "title": "2027 Ford Ranger Wildtrak 2.0L Turbo Diesel Double Cab 4WD"
+    },
+    {
       "vehicle_id": "798384",
       "title": "2027 Ford Ranger Wildtrak 2.0L Turbo Diesel Double Cab 4WD"
     },
     {
       "vehicle_id": "165863",
       "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD"
-    },
-    {
-      "vehicle_id": "165859",
-      "title": "2026 Ford Everest Platinum 3.0L V6 Turbo Diesel 7 Seater SUV"
-    },
-    {
-      "vehicle_id": "165886",
-      "title": "2026 Ford Transit Custom 320L 2.0L Diesel/8 Auto"
-    },
-    {
-      "vehicle_id": "165880",
-      "title": "2026 Ford Transit Custom 320S SWB 2.0L Diesel"
-    },
-    {
-      "vehicle_id": "165890",
-      "title": "2026 Ford Ranger Wildtrak 3.0L V6 Diesel 4WD"
-    },
-    {
-      "vehicle_id": "41644",
-      "title": "2026 Ford Escape Titanium 2.5 L Hybrid"
-    },
-    {
-      "vehicle_id": "165659",
-      "title": "2026 Ford Ranger Wolftrak V6 Turbo Diesel Double Cab 4WD"
-    },
-    {
-      "vehicle_id": "165917",
-      "title": "2026 Ford Ranger Raptor 3.0L V6 Turbo HERROD PERFORMANCE"
     }
   ],
-  "wolftrak_vehicles": 4
+  "wolftrak_vehicles": 5
 }
