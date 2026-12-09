@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:32:31.674Z",
+  "generated_at": "2026-12-09T20:36:27.754Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -17,13 +17,13 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 38,
-  "source_vehicles_before_filter": 38,
+  "upstream_vehicles": 39,
+  "source_vehicles_before_filter": 39,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 32,
-  "match_rate": 0.8421052631578947,
-  "matched_by_title_and_mileage": 32,
+  "published_vehicles": 33,
+  "match_rate": 0.8461538461538461,
+  "matched_by_title_and_mileage": 33,
   "matched_by_title_only": null,
   "unmatched": [
     {
@@ -63,7 +63,7 @@
     },
     {
       "vehicle_id": "95885",
-      "title": "2022 Fiat 500 1.2L Lounge S9",
+      "title": "2022 Fiat 500 1.2L Lounge",
       "mileage": "67707",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4103913",
       "candidate_count": 0
