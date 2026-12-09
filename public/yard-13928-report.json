@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:05:46.837Z",
+  "generated_at": "2026-12-09T05:32:33.854Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=13928&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": "1077",
@@ -17,16 +17,24 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 11,
-  "source_vehicles_before_filter": 11,
+  "upstream_vehicles": 10,
+  "source_vehicles_before_filter": 10,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 11,
-  "match_rate": 1,
-  "matched_by_title_and_mileage": 11,
+  "published_vehicles": 9,
+  "match_rate": 0.9,
+  "matched_by_title_and_mileage": 9,
   "matched_by_title_only": null,
-  "unmatched": [],
-  "inventory_cards_found": 54,
+  "unmatched": [
+    {
+      "vehicle_id": "95635",
+      "title": "2021 Ford Everest Sport 4WD 2.0 Bi Turbo 7str 10spd ON SALE",
+      "mileage": "125079",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=3997281",
+      "candidate_count": 0
+    }
+  ],
+  "inventory_cards_found": 47,
   "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
   "website_checked_this_run": false
 }
