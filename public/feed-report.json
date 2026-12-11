@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:24:04.791Z",
+  "generated_at": "2026-12-11T05:45:20.470Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,13928,13929,13930&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -17,13 +17,13 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 57,
-  "source_vehicles_before_filter": 57,
+  "upstream_vehicles": 59,
+  "source_vehicles_before_filter": 59,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 47,
-  "match_rate": 0.8245614035087719,
-  "matched_by_title_and_mileage": 47,
+  "published_vehicles": 46,
+  "match_rate": 0.7796610169491526,
+  "matched_by_title_and_mileage": 46,
   "matched_by_title_only": null,
   "unmatched": [
     {
@@ -69,6 +69,13 @@
       "candidate_count": 0
     },
     {
+      "vehicle_id": "95886",
+      "title": "2024 Mitsubishi Outlander VRX 2.5L 7 Seater NZ New",
+      "mileage": "28036",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4104649",
+      "candidate_count": 0
+    },
+    {
       "vehicle_id": "95862",
       "title": "2026 Ford Ranger New Gen Wildtrak 4WD 2.0 Bi Turbo 10spd",
       "mileage": "11954",
@@ -90,6 +97,20 @@
       "candidate_count": 0
     },
     {
+      "vehicle_id": "95903",
+      "title": "2022 Ford Ranger New Gen Raptor 4WD 3.0V6 Twin Turbo 10spd",
+      "mileage": "59038",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4104803",
+      "candidate_count": 0
+    },
+    {
+      "vehicle_id": "95736",
+      "title": "2018 Ford Ranger XLT 4WD 3.2TD D/Cab Flatdeck",
+      "mileage": "157263",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4105122",
+      "candidate_count": 0
+    },
+    {
       "vehicle_id": "95635",
       "title": "2021 Ford Everest Sport 4WD 2.0 Bi Turbo 7str 10spd ON SALE",
       "mileage": "125079",
@@ -97,7 +118,7 @@
       "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 47,
+  "inventory_cards_found": 46,
   "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
   "website_checked_this_run": false
 }
