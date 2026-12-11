@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T09:41:14.826Z",
+  "generated_at": "2026-12-11T05:45:48.867Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-10T09:24:04.791Z",
-    "2026-12-10T09:24:07.415Z"
+    "2026-12-11T05:45:20.470Z",
+    "2026-12-11T05:45:23.294Z"
   ],
-  "published_vehicles": 100,
-  "new_demo_source_vehicles": 67,
+  "published_vehicles": 99,
+  "new_demo_source_vehicles": 70,
   "new_demo_published_vehicles": 53,
-  "new_demo_match_rate": 0.7910447761194029,
+  "new_demo_match_rate": 0.7571428571428571,
   "minimum_new_demo_match_rate": 0.7,
   "unresolved": [
     {
@@ -58,6 +58,18 @@
     {
       "vehicle_id": "165863",
       "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD"
+    },
+    {
+      "vehicle_id": "165829",
+      "title": "2026 Ford Ranger XL 4X4 2.0L Diesel Super Cab Chassis"
+    },
+    {
+      "vehicle_id": "165930",
+      "title": "2026 Ford Ranger Wildtrak 2.0L Turbo Diesel Double Cab 4WD"
+    },
+    {
+      "vehicle_id": "165934",
+      "title": "2026 Ford Ranger Wildtrak 3.0L V6 Diesel 4WD"
     },
     {
       "vehicle_id": "165698",
