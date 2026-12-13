@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T05:58:24.791Z",
+  "generated_at": "2026-12-13T21:01:19.638Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-13T05:54:46.808Z",
-    "2026-12-13T05:54:49.224Z"
+    "2026-12-13T21:00:29.069Z",
+    "2026-12-13T21:00:31.354Z"
   ],
-  "published_vehicles": 99,
-  "new_demo_source_vehicles": 70,
-  "new_demo_published_vehicles": 53,
-  "new_demo_match_rate": 0.7571428571428571,
+  "published_vehicles": 113,
+  "new_demo_source_vehicles": 69,
+  "new_demo_published_vehicles": 57,
+  "new_demo_match_rate": 0.8260869565217391,
   "minimum_new_demo_match_rate": 0.7,
   "unresolved": [
     {
@@ -58,27 +58,7 @@
     {
       "vehicle_id": "165863",
       "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD"
-    },
-    {
-      "vehicle_id": "165829",
-      "title": "2026 Ford Ranger XL 4X4 2.0L Diesel Super Cab Chassis"
-    },
-    {
-      "vehicle_id": "165930",
-      "title": "2026 Ford Ranger Wildtrak 2.0L Turbo Diesel Double Cab 4WD"
-    },
-    {
-      "vehicle_id": "165934",
-      "title": "2026 Ford Ranger Wildtrak 3.0L V6 Diesel 4WD"
-    },
-    {
-      "vehicle_id": "165698",
-      "title": "2026 Ford Ranger Wolftrak 3.0L V6 Turbo Diesel Double Cab 4WD"
-    },
-    {
-      "vehicle_id": "165879",
-      "title": "2026 Ford Ranger XLT Double Cab W/S 4x4"
     }
   ],
-  "wolftrak_vehicles": 3
+  "wolftrak_vehicles": 4
 }
