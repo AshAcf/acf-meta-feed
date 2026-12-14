@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T14:11:14.615Z",
+  "generated_at": "2026-12-14T21:01:37.456Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-14T13:50:46.780Z",
-    "2026-12-14T13:50:49.443Z"
+    "2026-12-14T21:00:35.501Z",
+    "2026-12-14T21:00:38.601Z"
   ],
   "published_vehicles": 110,
-  "new_demo_source_vehicles": 69,
+  "new_demo_source_vehicles": 68,
   "new_demo_published_vehicles": 56,
-  "new_demo_match_rate": 0.8115942028985508,
+  "new_demo_match_rate": 0.8235294117647058,
   "minimum_new_demo_match_rate": 0.7,
   "unresolved": [
     {
@@ -58,10 +58,6 @@
     {
       "vehicle_id": "165863",
       "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD"
-    },
-    {
-      "vehicle_id": "713802",
-      "title": "2026 Ford Ranger XLT Bi Turbo Double cab 4X4 Wellside"
     }
   ],
   "wolftrak_vehicles": 4
