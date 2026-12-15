@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T00:00:48.169Z",
-  "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684&type=6",
+  "generated_at": "2026-12-15T11:57:06.768Z",
+  "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
   "custom_label_1": null,
@@ -17,13 +17,13 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 40,
-  "source_vehicles_before_filter": 40,
+  "upstream_vehicles": 42,
+  "source_vehicles_before_filter": 42,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 39,
-  "match_rate": 0.975,
-  "matched_by_title_and_mileage": 39,
+  "published_vehicles": 37,
+  "match_rate": 0.8809523809523809,
+  "matched_by_title_and_mileage": 37,
   "matched_by_title_only": null,
   "unmatched": [
     {
@@ -32,7 +32,37 @@
       "mileage": "6393",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4105573",
       "candidate_count": 0
+    },
+    {
+      "vehicle_id": "95919",
+      "title": "2024 Ford Puma ST-Line 1.0L Mild Hybrid Latest Model",
+      "mileage": "77375",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4105733",
+      "candidate_count": 0
+    },
+    {
+      "vehicle_id": "95819",
+      "title": "2021 Isuzu D-Max LS 2WD 3.0TDiesel 6spd Auto",
+      "mileage": "65696",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4105917",
+      "candidate_count": 0
+    },
+    {
+      "vehicle_id": "95905",
+      "title": "2026 Ford Ranger New Gen Platinum 4WD 3.0 V6 TD 10spd",
+      "mileage": "12490",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4107410",
+      "candidate_count": 0
+    },
+    {
+      "vehicle_id": "95881",
+      "title": "2026 Ford Ranger New Gen Wildtrak 4WD 3.0V6 TD 10spd",
+      "mileage": "12910",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4107875",
+      "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 123
+  "inventory_cards_found": 52,
+  "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
+  "website_checked_this_run": false
 }
