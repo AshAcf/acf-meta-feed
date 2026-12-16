@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:01:23.759Z",
+  "generated_at": "2026-12-16T23:56:59.385Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -26,6 +26,13 @@
   "matched_by_title_and_mileage": 34,
   "matched_by_title_only": null,
   "unmatched": [
+    {
+      "vehicle_id": "95567",
+      "title": "2016 Kia Sportage Urban EX 2.0 litre 6spd Auto NZ New ON SALE",
+      "mileage": "133471",
+      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=3967799",
+      "candidate_count": 0
+    },
     {
       "vehicle_id": "95841",
       "title": "2025 Ford Escape Titanium 2.5L FHEV Full Hybrid",
@@ -70,20 +77,13 @@
     },
     {
       "vehicle_id": "95891",
-      "title": "2024 Hyundai Santa Fe TM Elite 4WD 2.2TD",
+      "title": "2024 Hyundai Santa Fe TM Elite AWD 2.2TD 8spd Auto",
       "mileage": "65535",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4109554",
       "candidate_count": 0
-    },
-    {
-      "vehicle_id": "95901",
-      "title": "2021 Ford Ranger PX3 XLT 3.2TD 4x4 DC",
-      "mileage": "96408",
-      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4109728",
-      "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 50,
+  "inventory_cards_found": 48,
   "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
   "website_checked_this_run": false
 }
