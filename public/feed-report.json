@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:40:13.294Z",
+  "generated_at": "2026-12-18T00:23:55.451Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,13928,13929,13930&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -63,7 +63,7 @@
     },
     {
       "vehicle_id": "95916",
-      "title": "2026 Ford Everest New Gen Wildtrak 4WD 3.0V6 TD 10spd",
+      "title": "2026 Ford Everest New Gen Sport 4WD 3.0V6 TD 10spd",
       "mileage": "11085",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4107839",
       "candidate_count": 0
