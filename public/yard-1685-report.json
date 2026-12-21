@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:00:55.616Z",
+  "generated_at": "2026-12-21T21:00:55.627Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -17,14 +17,14 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 51,
-  "source_vehicles_before_filter": 51,
+  "upstream_vehicles": 55,
+  "source_vehicles_before_filter": 55,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 39,
-  "match_rate": 0.7647058823529411,
+  "published_vehicles": 43,
+  "match_rate": 0.7818181818181819,
   "matched_by_title_and_mileage": null,
-  "matched_by_title_only": 39,
+  "matched_by_title_only": 43,
   "unmatched": [
     {
       "vehicle_id": "165770",
@@ -50,7 +50,7 @@
     {
       "vehicle_id": "165834",
       "title": "2027 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4",
-      "mileage": "50",
+      "mileage": "100",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4070204",
       "candidate_count": 0
     },
@@ -111,5 +111,5 @@
       "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 123
+  "inventory_cards_found": 133
 }
