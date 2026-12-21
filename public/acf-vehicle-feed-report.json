@@ -1,23 +1,19 @@
 {
-  "generated_at": "2026-12-21T10:39:19.427Z",
+  "generated_at": "2026-12-21T21:01:40.004Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-20T21:27:27.966Z",
-    "2026-12-20T21:27:30.552Z"
+    "2026-12-21T21:00:41.664Z",
+    "2026-12-21T21:00:44.225Z"
   ],
-  "published_vehicles": 101,
-  "new_demo_source_vehicles": 73,
-  "new_demo_published_vehicles": 54,
-  "new_demo_match_rate": 0.7397260273972602,
+  "published_vehicles": 120,
+  "new_demo_source_vehicles": 72,
+  "new_demo_published_vehicles": 60,
+  "new_demo_match_rate": 0.8333333333333334,
   "minimum_new_demo_match_rate": 0.7,
   "unresolved": [
     {
       "vehicle_id": "165770",
       "title": "2025 Ford Transit Courier Tourneo Active"
-    },
-    {
-      "vehicle_id": "59058",
-      "title": "2026 Ford Everest Platinum 3.0L V6 Turbo Diesel 7 Seater SUV"
     },
     {
       "vehicle_id": "806341",
@@ -62,30 +58,6 @@
     {
       "vehicle_id": "165863",
       "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD"
-    },
-    {
-      "vehicle_id": "165861",
-      "title": "2026 Ford Everest Platinum 3.0L V6 Turbo Diesel 7 Seater SUV"
-    },
-    {
-      "vehicle_id": "165944",
-      "title": "2026 Ford Ranger XLT Double Cab 4WD 3.0L V6 Diesel"
-    },
-    {
-      "vehicle_id": "165950",
-      "title": "2026 Ford Mustang 5.0L V8 GT Fastback"
-    },
-    {
-      "vehicle_id": "165857",
-      "title": "2026 Ford Everest Wildtrak 3.0 V6 Turbo Diesel 7 Seater SUV 4WD"
-    },
-    {
-      "vehicle_id": "165808",
-      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4"
-    },
-    {
-      "vehicle_id": "165925",
-      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4"
     }
   ],
   "wolftrak_vehicles": 4
