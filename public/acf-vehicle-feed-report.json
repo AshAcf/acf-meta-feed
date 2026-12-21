@@ -1,19 +1,23 @@
 {
-  "generated_at": "2026-12-21T00:24:39.841Z",
+  "generated_at": "2026-12-21T10:39:19.427Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
     "2026-12-20T21:27:27.966Z",
     "2026-12-20T21:27:30.552Z"
   ],
   "published_vehicles": 101,
-  "new_demo_source_vehicles": 70,
+  "new_demo_source_vehicles": 73,
   "new_demo_published_vehicles": 54,
-  "new_demo_match_rate": 0.7714285714285715,
+  "new_demo_match_rate": 0.7397260273972602,
   "minimum_new_demo_match_rate": 0.7,
   "unresolved": [
     {
       "vehicle_id": "165770",
       "title": "2025 Ford Transit Courier Tourneo Active"
+    },
+    {
+      "vehicle_id": "59058",
+      "title": "2026 Ford Everest Platinum 3.0L V6 Turbo Diesel 7 Seater SUV"
     },
     {
       "vehicle_id": "806341",
@@ -66,6 +70,14 @@
     {
       "vehicle_id": "165944",
       "title": "2026 Ford Ranger XLT Double Cab 4WD 3.0L V6 Diesel"
+    },
+    {
+      "vehicle_id": "165950",
+      "title": "2026 Ford Mustang 5.0L V8 GT Fastback"
+    },
+    {
+      "vehicle_id": "165857",
+      "title": "2026 Ford Everest Wildtrak 3.0 V6 Turbo Diesel 7 Seater SUV 4WD"
     },
     {
       "vehicle_id": "165808",
