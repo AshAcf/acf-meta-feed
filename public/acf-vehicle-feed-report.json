@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T22:56:34.120Z",
+  "generated_at": "2026-12-22T23:32:16.496Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-22T22:56:03.833Z",
-    "2026-12-22T22:56:06.430Z"
+    "2026-12-22T23:29:11.415Z",
+    "2026-12-22T23:29:13.631Z"
   ],
-  "published_vehicles": 119,
+  "published_vehicles": 120,
   "new_demo_source_vehicles": 71,
   "new_demo_published_vehicles": 59,
   "new_demo_match_rate": 0.8309859154929577,
@@ -60,5 +60,5 @@
       "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD"
     }
   ],
-  "wolftrak_vehicles": 3
+  "wolftrak_vehicles": 4
 }
