@@ -15,9 +15,14 @@ if(mappedMode){
  const response=await fetch('https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,1685,1686,13928,13929,13930&type=6',{signal:AbortSignal.timeout(30000)});
  if(!response.ok)throw new Error(`AutoPlay HTTP ${response.status}`);
  const csv=await response.text();liveSourceFile=join(working,'live-autoplay.csv');await writeFile(liveSourceFile,csv);
- const websiteResponse=await fetch(source,{headers:{accept:'text/html','user-agent':'AvonCityFordFeedUpdater/1.0 (+https://www.avoncityford.com)'},signal:AbortSignal.timeout(30000)});
- if(!websiteResponse.ok)throw new Error(`Inventory HTTP ${websiteResponse.status}`);
- const liveWebsiteHtml=await websiteResponse.text();
+ let liveWebsiteHtml='';
+ try{
+  const websiteResponse=await fetch(source,{headers:{accept:'text/html','user-agent':'AvonCityFordFeedUpdater/1.0 (+https://www.avoncityford.com)'},signal:AbortSignal.timeout(30000)});
+  if(websiteResponse.ok)liveWebsiteHtml=await websiteResponse.text();
+  else console.warn(`Live website discovery skipped: inventory HTTP ${websiteResponse.status}.`);
+ }catch(error){
+  console.warn(`Live website discovery skipped: ${error.message}`);
+ }
  const previous=[...parseCSV(await readFile('public/acf-meta-feed.csv','utf8')),...parseCSV(await readFile('public/rangiora-meta-feed.csv','utf8')),...parseCSV(await readFile('public/yard-1684-used.csv','utf8')),...parseCSV(await readFile('public/yard-1685-new.csv','utf8')),...parseCSV(await readFile('public/yard-1686-demo.csv','utf8')),...parseCSV(await readFile('public/yard-13928-used.csv','utf8')),...parseCSV(await readFile('public/yard-13929-demo.csv','utf8')),...parseCSV(await readFile('public/yard-13930-new.csv','utf8'))];
  const maps={...JSON.parse(await readFile('public/yard-1684-url-map.json','utf8')),...JSON.parse(await readFile('public/yard-1685-url-map.json','utf8')),...JSON.parse(await readFile('public/yard-1686-url-map.json','utf8')),...JSON.parse(await readFile('public/yard-13928-url-map.json','utf8')),...JSON.parse(await readFile('public/yard-13929-url-map.json','utf8')),...JSON.parse(await readFile('public/yard-13930-url-map.json','utf8')),...JSON.parse(await readFile('public/url-map.json','utf8')),...JSON.parse(await readFile('public/rangiora-url-map.json','utf8'))};
  html=`${matchingHTML(mappedRecords(parseCSV(csv),previous,maps))}\n${liveWebsiteHtml}`;
