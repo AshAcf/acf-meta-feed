@@ -9,10 +9,15 @@ test('only live stock with unchanged identity and known URLs is refreshed',()=>{
  assert.equal(mappedRecords([{...vehicle,year:'2025'}],[vehicle],{'001':vehicle.URL}).length,0);
  assert.equal(mappedRecords([{...vehicle,title:'2024 Ford Ranger Platinum'}],[vehicle],{'001':vehicle.URL}).length,0);
  assert.equal(mappedRecords(live,[vehicle],{'001':'https://example.com/car'}).length,0);
+ assert.equal(mappedRecords([live[1]],[vehicle],{'new-stock':'https://www.avoncityford.com/vehicles/stock/456/1002/ford-ranger'}).length,1);
 });
 test('synthetic matching input encodes text and keeps an exact year/title key',()=>{
  const html=matchingHTML([vehicle]);assert(html.includes('2024 25000 KM'));assert(html.includes('>Ford Ranger Wildtrak</a>'));assert(html.includes('data-vehicle-id="001"'));
 });
 test('CSV quoted commas and leading-zero IDs remain intact',()=>{
  const parsed=parseCSV('vehicle_id,URL,title\r\n001,https://example.com,"A, B"');assert.equal(parsed[0].vehicle_id,'001');assert.equal(parsed[0].title,'A, B');
+});
+test('a website URL shared by active vehicle IDs is rejected as ambiguous',()=>{
+ const second={...vehicle,vehicle_id:'002'};
+ assert.equal(mappedRecords([vehicle,second],[vehicle,second],{'001':vehicle.URL,'002':vehicle.URL}).length,0);
 });

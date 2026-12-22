@@ -17,10 +17,18 @@ const normal=s=>String(s||'').toLowerCase().replace(/\bon sale\b|\bsale\b/g,' ')
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function mappedRecords(current,previous,mappings){
  const old=new Map(previous.map(r=>[r.vehicle_id,r]));
+ const linkOwners=new Map();
+ for(const record of current){
+  const link=mappings[record.vehicle_id];
+  if(!link)continue;
+  if(!linkOwners.has(link))linkOwners.set(link,[]);
+  linkOwners.get(link).push(record.vehicle_id);
+ }
  return current.flatMap(r=>{
   const prior=old.get(r.vehicle_id),link=mappings[r.vehicle_id];
-  if(!prior||!link)return [];
-  if(['year','make','model','title'].some(k=>normal(r[k])!==normal(prior[k])))return [];
+  if(!link)return [];
+  if((linkOwners.get(link)||[]).length!==1)return [];
+  if(prior&&['year','make','model','title'].some(k=>normal(r[k])!==normal(prior[k])))return [];
   let u;try{u=new URL(link);}catch{return [];}
   if(u.protocol!=='https:'||!['www.avoncityford.com','avoncityford.com'].includes(u.hostname)||!/^\/vehicles\/stock\/\d+\/(1002|1077)\//.test(u.pathname))return [];
   return [{...r,URL:u.href}];

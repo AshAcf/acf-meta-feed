@@ -291,7 +291,7 @@ async function main() {
     const titleKey = normaliseTitle(title);
     const candidates = MATCH_TITLE_ONLY ? (byTitle.get(titleKey) || []) : (byKey.get(key) || []);
     const idMatchedVehicle = byVehicleId.get(reference) || null;
-    const matchedVehicle = idMatchedVehicle || (MATCH_TITLE_ONLY ? candidates.shift() : (candidates.length === 1 ? candidates[0] : null));
+    const matchedVehicle = idMatchedVehicle || (candidates.length === 1 ? candidates.shift() : null);
     if (idMatchedVehicle) matchedByVehicleId += 1;
     const url = matchedVehicle?.url || "";
 
