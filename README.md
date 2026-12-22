@@ -105,6 +105,6 @@ In Meta Commerce Manager, replace the Autoplay scheduled feed URL with the GitHu
 
 ## Autoplay sources
 
-- ACF: `http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684&type=6`
+- Main ACF catalog, all Christchurch and Rangiora Used/New/Demo yards: `http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,1685,1686,13928,13929,13930&type=6`
 - Rangiora Used/Demo/New: `http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=13928,13929,13930&type=6`
 - Best Ever Runout New/Demo: `http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6`

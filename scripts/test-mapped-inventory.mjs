@@ -11,7 +11,7 @@ test('only live stock with unchanged identity and known URLs is refreshed',()=>{
  assert.equal(mappedRecords(live,[vehicle],{'001':'https://example.com/car'}).length,0);
 });
 test('synthetic matching input encodes text and keeps an exact year/title key',()=>{
- const html=matchingHTML([vehicle]);assert(html.includes('2024 25000 KM'));assert(html.includes('>Ford Ranger Wildtrak</a>'));
+ const html=matchingHTML([vehicle]);assert(html.includes('2024 25000 KM'));assert(html.includes('>Ford Ranger Wildtrak</a>'));assert(html.includes('data-vehicle-id="001"'));
 });
 test('CSV quoted commas and leading-zero IDs remain intact',()=>{
  const parsed=parseCSV('vehicle_id,URL,title\r\n001,https://example.com,"A, B"');assert.equal(parsed[0].vehicle_id,'001');assert.equal(parsed[0].title,'A, B');

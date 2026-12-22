@@ -29,6 +29,6 @@ export function mappedRecords(current,previous,mappings){
 export function matchingHTML(records){
  return records.map(r=>{
   const title=String(r.title||r.description||'').replace(new RegExp('^'+r.year+'\\s+'),'');
-  return `<article class="gw-product-card"><h3 class="gw-card__title"><a href="${esc(r.URL)}">${esc(title)}</a></h3><div class="gw-product-card__specs">${esc(r.year)} ${esc(r['mileage.value'])} KM</div></article>`;
+  return `<article class="gw-product-card"><span data-vehicle-id="${esc(r.vehicle_id)}"></span><h3 class="gw-card__title"><a href="${esc(r.URL)}">${esc(title)}</a></h3><div class="gw-product-card__specs">${esc(r.year)} ${esc(r['mileage.value'])} KM</div></article>`;
  }).join('\n');
 }

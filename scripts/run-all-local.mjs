@@ -4,7 +4,7 @@ import { resolve } from "node:path";
 const feeds = [
   {
     name: "acf",
-    autoplayUrl: "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,13928,13929,13930&type=6",
+    autoplayUrl: "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,1685,1686,13928,13929,13930&type=6",
     outputFile: "public/acf-meta-feed.csv",
     mapFile: "public/url-map.json",
     reportFile: "public/feed-report.json",

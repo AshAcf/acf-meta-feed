@@ -202,6 +202,7 @@ function inventoryCards(html) {
     const title = `${year} ${stripTags(heading[2])}`.trim();
 
     cards.push({
+      vehicleId: decodeHtml(body.match(/data-vehicle-id=["']([^"']+)["']/i)?.[1] || ""),
       key: `${normaliseTitle(title)}|${mileageValue(mileage)}`,
       title,
       mileage: mileageValue(mileage),
@@ -254,7 +255,9 @@ async function main() {
 
   const byKey = new Map();
   const byTitle = new Map();
+  const byVehicleId = new Map();
   for (const vehicle of inventory) {
+    if (vehicle.vehicleId) byVehicleId.set(vehicle.vehicleId, vehicle);
     if (!byKey.has(vehicle.key)) byKey.set(vehicle.key, []);
     byKey.get(vehicle.key).push(vehicle);
     const titleKey = normaliseTitle(vehicle.title);
@@ -264,6 +267,7 @@ async function main() {
 
   const unmatched = [];
   const urlMap = {};
+  let matchedByVehicleId = 0;
 
   const includeTitleRegex = INCLUDE_TITLE_PATTERN ? new RegExp(INCLUDE_TITLE_PATTERN, "i") : null;
   const includeYardRegex = INCLUDE_YARD_PATTERN ? new RegExp(INCLUDE_YARD_PATTERN, "i") : null;
@@ -286,7 +290,9 @@ async function main() {
     const key = `${normaliseTitle(title)}|${mileageValue(record["mileage.value"])}`;
     const titleKey = normaliseTitle(title);
     const candidates = MATCH_TITLE_ONLY ? (byTitle.get(titleKey) || []) : (byKey.get(key) || []);
-    const matchedVehicle = MATCH_TITLE_ONLY ? candidates.shift() : (candidates.length === 1 ? candidates[0] : null);
+    const idMatchedVehicle = byVehicleId.get(reference) || null;
+    const matchedVehicle = idMatchedVehicle || (MATCH_TITLE_ONLY ? candidates.shift() : (candidates.length === 1 ? candidates[0] : null));
+    if (idMatchedVehicle) matchedByVehicleId += 1;
     const url = matchedVehicle?.url || "";
 
     if (!url) {
@@ -360,6 +366,7 @@ async function main() {
     match_rate: matchRate,
     matched_by_title_and_mileage: MATCH_TITLE_ONLY ? null : corrected.length,
     matched_by_title_only: MATCH_TITLE_ONLY ? corrected.length : null,
+    matched_by_vehicle_id: matchedByVehicleId,
     unmatched,
     inventory_cards_found: inventory.length
   };
