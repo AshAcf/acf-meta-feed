@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:34:19.131Z",
+  "generated_at": "2026-12-23T20:34:27.264Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,1685,1686,13928,13929,13930&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -36,14 +36,14 @@
     },
     {
       "vehicle_id": "95907",
-      "title": "2024 Ford Ranger New Gen XLT 4x2 2.0L",
+      "title": "2024 Ford Ranger New Gen XLT 4x2 2.0 Bi Turbo 10spd",
       "mileage": "17499",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4126141",
       "candidate_count": 0
     },
     {
       "vehicle_id": "95930",
-      "title": "2020 Toyota Yaris Hybrid",
+      "title": "2020 Toyota Yaris Hybrid 1.5L Auto Hi Spec",
       "mileage": "103956",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4126169",
       "candidate_count": 0
