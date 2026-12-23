@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T01:25:22.021Z",
+  "generated_at": "2026-12-23T05:49:33.716Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-23T00:42:11.035Z",
-    "2026-12-23T00:42:14.354Z"
+    "2026-12-23T05:48:59.250Z",
+    "2026-12-23T05:49:02.001Z"
   ],
-  "published_vehicles": 124,
+  "published_vehicles": 123,
   "new_demo_source_vehicles": 71,
-  "new_demo_published_vehicles": 63,
-  "new_demo_match_rate": 0.8873239436619719,
+  "new_demo_published_vehicles": 62,
+  "new_demo_match_rate": 0.8732394366197183,
   "minimum_new_demo_match_rate": 0.7,
   "unresolved": [
     {
@@ -22,6 +22,10 @@
     {
       "vehicle_id": "165842",
       "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4"
+    },
+    {
+      "vehicle_id": "165953",
+      "title": "2026 Ford Ranger Wildtrak 3.0L V6 Diesel 4WD"
     },
     {
       "vehicle_id": "165694",
