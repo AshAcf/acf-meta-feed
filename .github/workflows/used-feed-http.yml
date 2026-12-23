@@ -10,6 +10,9 @@ on:
       - 'scripts/update-feed.mjs'
       - '.github/workflows/used-feed-http.yml'
       - 'scripts/mapped-inventory.mjs'
+      - 'public/url-map.json'
+      - 'public/rangiora-url-map.json'
+      - 'public/yard-*-url-map.json'
 permissions:
   contents: write
 concurrency:

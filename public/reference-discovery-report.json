@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-23T00:35:24.870Z",
+  "autoplay_active_vehicles": 132,
+  "website_vehicle_pages": 134,
+  "target_vehicle_ids": [
+    "802770",
+    "809591",
+    "806370",
+    "798384",
+    "165863",
+    "165808",
+    "165906",
+    "165658",
+    "165842",
+    "165694",
+    "165719",
+    "165677",
+    "165925"
+  ],
+  "candidate_pages_checked": 8,
+  "pages_with_reference": 8,
+  "verified_active_vehicles": 124,
+  "unresolved_active_vehicles": [
+    {
+      "vehicle_id": "165658",
+      "yard_id": "1685",
+      "yard_name": "New Cars",
+      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 2WD"
+    },
+    {
+      "vehicle_id": "165863",
+      "yard_id": "1685",
+      "yard_name": "New Cars",
+      "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD"
+    },
+    {
+      "vehicle_id": "165842",
+      "yard_id": "1685",
+      "yard_name": "New Cars",
+      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4"
+    },
+    {
+      "vehicle_id": "165694",
+      "yard_id": "1686",
+      "yard_name": "Demo Cars",
+      "title": "2026 Ford Ranger Wolftrak 3.0L V6 Turbo Diesel Double Cab 4WD"
+    },
+    {
+      "vehicle_id": "165719",
+      "yard_id": "1686",
+      "yard_name": "Demo Cars",
+      "title": "2026 Ford Ranger Wolftrak 3.0L V6 Turbo Diesel Double Cab 4WD"
+    },
+    {
+      "vehicle_id": "165677",
+      "yard_id": "1686",
+      "yard_name": "Demo Cars",
+      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 2WD"
+    },
+    {
+      "vehicle_id": "165808",
+      "yard_id": "1686",
+      "yard_name": "Demo Cars",
+      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4"
+    },
+    {
+      "vehicle_id": "165925",
+      "yard_id": "1686",
+      "yard_name": "Demo Cars",
+      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4"
+    }
+  ],
+  "ignored_website_pages_not_in_autoplay": [],
+  "page_errors": []
+}

@@ -121,6 +121,10 @@ await run("scripts/capture-inventory.mjs", {
   MIN_INVENTORY_CARDS: "20"
 });
 
+await run("scripts/discover-reference-mappings.mjs", {
+  REFERENCE_SEARCH_FILE: "cache/acf-current.html"
+});
+
 for (const feed of feeds) {
   console.log(`Generating ${feed.name} feed...`);
   const isRangiora = feed.urlBranchId === "1077";
