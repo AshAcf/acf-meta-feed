@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:34:27.264Z",
+  "generated_at": "2026-12-24T01:20:28.939Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,1685,1686,13928,13929,13930&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -17,15 +17,15 @@
   "require_sale_price": false,
   "allow_empty_source": false,
   "allow_empty_result": false,
-  "upstream_vehicles": 137,
-  "source_vehicles_before_filter": 137,
+  "upstream_vehicles": 132,
+  "source_vehicles_before_filter": 132,
   "include_vehicle_ids_file": null,
   "exclude_vehicle_ids_file": null,
-  "published_vehicles": 123,
-  "match_rate": 0.8978102189781022,
-  "matched_by_title_and_mileage": 123,
+  "published_vehicles": 120,
+  "match_rate": 0.9090909090909091,
+  "matched_by_title_and_mileage": 120,
   "matched_by_title_only": null,
-  "matched_by_vehicle_id": 123,
+  "matched_by_vehicle_id": 119,
   "unmatched": [
     {
       "vehicle_id": "95918",
@@ -63,13 +63,6 @@
       "candidate_count": 0
     },
     {
-      "vehicle_id": "165658",
-      "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 2WD",
-      "mileage": "100",
-      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4077028",
-      "candidate_count": 0
-    },
-    {
       "vehicle_id": "165863",
       "title": "2027 Ford Everest Platinum 3.0 V6 Diesel Turbo SUV 7 Seater 4WD",
       "mileage": "100",
@@ -91,18 +84,11 @@
       "candidate_count": 5
     },
     {
-      "vehicle_id": "165694",
-      "title": "2026 Ford Ranger Wolftrak 3.0L V6 Turbo Diesel Double Cab 4WD",
-      "mileage": "100",
-      "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=3992607",
-      "candidate_count": 2
-    },
-    {
       "vehicle_id": "165719",
       "title": "2026 Ford Ranger Wolftrak 3.0L V6 Turbo Diesel Double Cab 4WD",
       "mileage": "100",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4005001",
-      "candidate_count": 2
+      "candidate_count": 0
     },
     {
       "vehicle_id": "165677",
@@ -126,7 +112,7 @@
       "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 123,
+  "inventory_cards_found": 119,
   "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
   "website_checked_this_run": false
 }
