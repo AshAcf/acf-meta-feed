@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:06:08.869Z",
+  "generated_at": "2026-12-24T18:38:34.734Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -56,7 +56,7 @@
       "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 118,
+  "inventory_cards_found": 119,
   "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
   "website_checked_this_run": false
 }
