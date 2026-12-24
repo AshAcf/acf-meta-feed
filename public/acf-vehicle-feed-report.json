@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T10:26:23.772Z",
+  "generated_at": "2026-12-24T18:39:22.569Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-24T10:06:11.059Z",
-    "2026-12-24T10:06:13.704Z"
+    "2026-12-24T18:38:36.638Z",
+    "2026-12-24T18:38:39.080Z"
   ],
-  "published_vehicles": 118,
+  "published_vehicles": 120,
   "new_demo_source_vehicles": 68,
   "new_demo_published_vehicles": 60,
   "new_demo_match_rate": 0.8823529411764706,
@@ -44,5 +44,5 @@
       "title": "2026 Ford Ranger XLT 2.0L Turbo Diesel Double Cab 4X4"
     }
   ],
-  "wolftrak_vehicles": 0
+  "wolftrak_vehicles": 2
 }
