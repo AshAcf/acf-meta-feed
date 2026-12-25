@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T10:38:02.094Z",
+  "generated_at": "2026-12-25T18:39:31.124Z",
   "upstream_feed": "http://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1685,1686&type=6",
   "used_source_generated_at": [
-    "2026-12-25T10:13:55.505Z",
-    "2026-12-25T10:13:57.855Z"
+    "2026-12-25T18:39:01.808Z",
+    "2026-12-25T18:39:04.255Z"
   ],
   "published_vehicles": 120,
   "new_demo_source_vehicles": 68,
