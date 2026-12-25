@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:38:36.638Z",
+  "generated_at": "2026-12-25T01:13:42.760Z",
   "upstream_feed": "https://dataapi.autoplay.co.nz/fbookAd.ashx?id=29&yardList=1684,1685,1686,13928,13929,13930&type=6",
   "acf_inventory_url": "https://www.avoncityford.com/vehicles/search",
   "url_branch_id": null,
@@ -25,7 +25,7 @@
   "match_rate": 0.916030534351145,
   "matched_by_title_and_mileage": 120,
   "matched_by_title_only": null,
-  "matched_by_vehicle_id": 119,
+  "matched_by_vehicle_id": 120,
   "unmatched": [
     {
       "vehicle_id": "95918",
@@ -81,7 +81,7 @@
       "title": "2026 Ford Ranger Wolftrak 3.0L V6 Turbo Diesel Double Cab 4WD",
       "mileage": "100",
       "original_url": "https://www.avoncityford.co.nz/used-car-detail?id=4005001",
-      "candidate_count": 0
+      "candidate_count": 2
     },
     {
       "vehicle_id": "165677",
@@ -105,7 +105,7 @@
       "candidate_count": 0
     }
   ],
-  "inventory_cards_found": 119,
+  "inventory_cards_found": 120,
   "url_verification": "Previously verified stock-ID mappings; year/make/model/title rechecked against live AutoPlay",
   "website_checked_this_run": false
 }
